@@ -1,0 +1,1 @@
+Nyomtatással előállított [kiadvány]().
