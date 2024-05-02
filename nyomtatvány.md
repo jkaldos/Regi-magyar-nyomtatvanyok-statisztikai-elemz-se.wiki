@@ -1,1 +1,1 @@
-Nyomtatással előállított [kiadvány]().
+Nyomtatással előállított [kiadvány](https://github.com/jkaldos/Regi-magyar-nyomtatvanyok-statisztikai-elemz-se/wiki/kiadv%C3%A1ny).
