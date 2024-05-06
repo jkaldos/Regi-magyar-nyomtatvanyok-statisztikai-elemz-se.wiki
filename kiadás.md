@@ -1,0 +1,1 @@
+Egy MŰ sokszorosított eljárással készített manifesztációja.
